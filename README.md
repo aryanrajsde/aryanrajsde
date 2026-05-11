@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Aryan Raj 👋
 
-<!--
-**aryanrajsde/aryanrajsde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Java Developer
 
-Here are some ideas to get you started:
+Backend-focused developer with hands-on experience in Java, Spring Boot, REST APIs, JDBC, and MySQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+- Java
+- Spring Boot
+- REST APIs
+- JDBC
+- MySQL
+- Git & GitHub
+- HTML & CSS
+
+---
+
+## 📌 Projects
+
+- AI Chat Assistant
+- Krypturg – PC Customization Platform
+- Path Finding Visualizer
+- PlantO – Nursery Management System
+
+---
+
+## 📚 Currently Learning
+
+- Spring Boot Backend Development
+- REST API Design
+- SQL Optimization
+- Problem Solving
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/aryanrajsde
